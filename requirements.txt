@@ -7,3 +7,6 @@ langchain-mcp-adapters
 langgraph-checkpoint-sqlite
 langsmith
 python-dotenv
+streamlit
+pandas
+plotly
